@@ -1,9 +1,9 @@
 # Hi, I'm Hillel Ohayon 👋  
-**Team Lead | Data Analyst | B.Sc. in Computer Science & Mathematics | M.Sc. in Data Science & AI (in progress)**
+**AI Engineer | B.Sc. in Computer Science & Mathematics | M.Sc. in Data Science & AI (Candidate)**
 
-I’m a data analyst and team lead with a strong background in large-scale data systems, machine learning research, and operational analytics. I hold a B.Sc. in Computer Science & Mathematics and am currently completing an M.Sc. in Data Science & AI (started October 2025).
+I am an AI Engineer with a strong background in machine learning research, neural network design, and large-scale data systems. I hold a B.Sc. in Computer Science & Mathematics and am currently pursuing an M.Sc. in Data Science & AI with Thesis, having started in October 2025.
 
-Currently serving as a **Team Lead of Data Analysts and BI Experts** in the Israeli Intelligence Corps, I lead complex, mission-critical data initiatives that drive real-world impact. My strengths lie in problem-solving, modern data engineering tools, and building ML-driven solutions that turn complex data into actionable insights.
+I specialize in the end-to-end lifecycle of AI solutions. My work involves adapting and fine-tuning state-of-the-art (SOTA) open-source models, designing custom neural network architectures, and implementing advanced feature engineering pipelines to solve complex operational challenges. I am experienced in deploying high-impact ML models into mission-critical production environments and building the robust data infrastructure required to support them.
 
 ---
 
