@@ -9,7 +9,7 @@ I specialize in the end-to-end lifecycle of AI solutions. My work involves adapt
 
 ## 📌 Experience
 
-### **AI Engineer - Israeli Intelligence Corps** 
+### **AI Engineer** 
 *Feb 2026 - Present* 
 - Adapting, fine-tuning, and optimizing SOTA open-source models for specialized internal environments.
 - Designing custom neural network architectures and advanced feature engineering pipelines for complex classification challenges.
@@ -17,14 +17,14 @@ I specialize in the end-to-end lifecycle of AI solutions. My work involves adapt
 - Developing and implementing AI-driven solutions to solve high-impact operational challenges.
 - Building large-scale data pipelines and real-time analytics to support model training and evaluation.
 
-### **Team Lead, Data Analysts & BI - Israeli Intelligence Corps**  
+### **Team Lead, Data Analysts & BI**  
 *Apr 2024 - Feb 2026*  
 - Leading a cross-functional team on mission-critical data initiatives  
 - Designing and maintaining large-scale ETL pipelines  
 - Building real-time analytics systems and executive-level dashboards  
 - Owning technical design, delivery, and team leadership for high-impact solutions
 
-### **Data Analyst - Israeli Intelligence Corps**  
+### **Data Analyst**  
 *Jan 2024 - Dec 2024*  
 - Worked on high-scale data processing, analysis, and visualization  
 - Developed data-driven solutions supporting operational decision-making  
