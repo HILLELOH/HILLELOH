@@ -47,6 +47,7 @@ AI engineer building products and agents on self-hosted large language models. M
 
 ## Projects
 
+- [Devon](https://github.com/rabatkalim/Devon) (team project): an AI agent that detects a broken Kubernetes service, finds the change that caused it and opens a fix as a pull request. After a person approves the fix, Devon verifies the recovery and reverts the fix if the problem remains
 - [AI-Mediated Coalition Formation](https://github.com/HILLELOH/pref_voting/tree/performance-improvement): a Python implementation of the algorithm in [Briman, Shapiro and Talmon](https://arxiv.org/abs/2512.05983), where a language model writes compromise proposals that groups of voters can agree on, with a Flask web app and performance benchmarks
 - [PyGeoGebra](https://github.com/HILLELOH/Project_Geo_Gebra): an interactive geometry application in Python, with a drawing canvas, live algebra panel and computational geometry algorithms
 
