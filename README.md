@@ -44,7 +44,6 @@ It was also the only method we compared that caught all 9 Hide-and-Seek models, 
 
 - **[KNN+X](https://github.com/danigil/KNN-X)** makes k-nearest neighbors smarter: when the neighbors' vote is too close, it trains a second classifier on them. [Published at CSCML 2024](https://cris.iucc.ac.il/en/publications/knnx/) with Daniel Gilkarov and Lee-Ad Gottlieb.
 - **[PyGeoGebra](https://github.com/HILLELOH/Project_Geo_Gebra)** is GeoGebra rebuilt in Python, with a canvas you can draw on, live equations and geometry algorithms.
-- **Steganalysis in neural networks** is a statistical algorithm that detects hidden patterns in deep learning models.
 
 ## Experience
 
