@@ -48,7 +48,10 @@ AI engineer building products and agents on self-hosted large language models. M
 ## Projects
 
 - [AI-Mediated Coalition Formation](https://github.com/HILLELOH/pref_voting/tree/performance-improvement): a Python implementation of the algorithm in [Briman, Shapiro and Talmon](https://arxiv.org/abs/2512.05983), where a language model writes compromise proposals that groups of voters can agree on, with a Flask web app and performance benchmarks
+- [HaMevakrim](https://ha-mevakrim.com): a Hebrew consumer opinion website, built with React, TypeScript, Express and Firebase Authentication
+- [AnimEngine](https://github.com/AnimEngine/AnimEngine) (team project): an Android app in Java that recommends anime based on what users like and dislike, with a serverless Firebase backend
 - [PyGeoGebra](https://github.com/HILLELOH/Project_Geo_Gebra): an interactive geometry application in Python, with a drawing canvas, live algebra panel and computational geometry algorithms
+- [Kohonen Self-Organizing Map](https://github.com/HILLELOH/Kohonen_implementation) (team project): a neural network algorithm implemented from scratch in NumPy, with visual analysis of how the map learns different data distributions
 
 ## Skills
 
