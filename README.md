@@ -1,82 +1,74 @@
-# Hi, I'm Hillel Ohayon 👋  
-**AI Engineer | B.Sc. in Computer Science & Mathematics | M.Sc. in Data Science & AI (Candidate)**
+# Hi, I'm Hillel Ohayon 👋
 
-I am an AI Engineer with a strong background in machine learning research, neural network design, and large-scale data systems. I hold a B.Sc. in Computer Science & Mathematics and am currently pursuing an M.Sc. in Data Science & AI with Thesis, having started in October 2025.
+**AI Engineer | AI Security Researcher | M.Sc. Candidate, Ariel University**
 
-I specialize in the end-to-end lifecycle of AI solutions. My work involves adapting and fine-tuning state-of-the-art (SOTA) open-source models, designing custom neural network architectures, and implementing advanced feature engineering pipelines to solve complex operational challenges. I am experienced in deploying high-impact ML models into mission-critical production environments and building the robust data infrastructure required to support them.
+I build AI systems and research how to keep them safe. At work I fine-tune open-source models and take them to production. In my research I detect malicious code hidden inside machine learning model files.
 
 ---
 
-## 📌 Experience
+## 📄 Publications
 
-### **AI Engineer** 
-*Feb 2026 - Present* 
-- Adapting, fine-tuning, and optimizing SOTA open-source models for specialized internal environments.
-- Designing custom neural network architectures and advanced feature engineering pipelines for complex classification challenges.
-- Managing the full deployment cycle of AI solutions into mission-critical production systems.
-- Developing and implementing AI-driven solutions to solve high-impact operational challenges.
-- Building large-scale data pipelines and real-time analytics to support model training and evaluation.
+- **[SafePickle: Robust and Generic ML Detection of Malicious Pickle-based ML Models](https://arxiv.org/abs/2602.19818)**  
+  Hillel Ohayon, Daniel Gilkarov, Ran Dubin. arXiv preprint, 2026. Submitted to IEEE Access.  
+  A machine learning scanner that detects malicious Pickle files without running them. Among the methods we compared, it was the only one to correctly classify all 9 evasive Hide-and-Seek models.
 
-### **Team Lead, Data Analysts & BI**  
-*Apr 2024 - Feb 2026*  
-- Leading a cross-functional team on mission-critical data initiatives  
-- Designing and maintaining large-scale ETL pipelines  
-- Building real-time analytics systems and executive-level dashboards  
-- Owning technical design, delivery, and team leadership for high-impact solutions
+- **[KNN+X](https://cris.iucc.ac.il/en/publications/knnx/)** ([code](https://github.com/danigil/KNN-X))  
+  Daniel Gilkarov, Lee-Ad Gottlieb, Hillel Ohayon. CSCML 2024.  
+  Improves k-nearest neighbors by training a second classifier on the neighbors when the majority vote is not decisive.
 
-### **Data Analyst**  
-*Jan 2024 - Dec 2024*  
-- Worked on high-scale data processing, analysis, and visualization  
-- Developed data-driven solutions supporting operational decision-making  
-- Improved analytical capabilities across multiple systems
+---
+
+## 💼 Experience
+
+### AI Engineer
+*Feb 2026 – Present*
+- Fine-tune and optimize open-source models for specialized internal environments
+- Design neural network architectures and feature engineering pipelines for classification problems
+- Deploy models to production and build the data pipelines that support them
+
+### Team Lead, Data Analysts & BI
+*May 2025 – Feb 2026*
+- Led a cross-functional team, owning technical design and delivery
+- Designed and maintained large-scale ETL pipelines
+- Built real-time analytics systems and executive dashboards
+
+### Data Analyst
+*Jan 2024 – Dec 2024*
+- Processed, analyzed and visualized large-scale data to support operational decisions
+
+---
+
+## 🔬 Projects
+
+- **[PyGeoGebra](https://github.com/HILLELOH/Project_Geo_Gebra)**: a Python version of GeoGebra, with an interactive geometry canvas, live algebra panel and algorithms such as convex hull and triangulation
+- **Steganalysis in Neural Networks**: a statistical algorithm for detecting hidden patterns and anomalies in deep learning models
+- **Sentiment Classification**: a wrapper that combines classical machine learning and deep learning models
 
 ---
 
 ## 🎓 Education
 
-- **M.Sc. in Data Science & AI**  
-  *In Progress — Oct 2025 - Present*
-
-- **B.Sc. in Computer Science & Mathematics - Ariel University**  
-  *Oct 2020 - Jun 2024*
-
----
-
-## 🧠 Research & Projects
-
-- **Steganalysis in Neural Networks**  
-  Developed a statistical algorithm for detecting hidden patterns and anomalies in deep learning models.
-
-- **Sentiment Classification (ML & DL Hybrid)**  
-  Built a custom machine learning wrapper combining classical ML and deep learning techniques to improve sentiment classification performance.
-
-- **Control Flow Graph (CFG) Signature-Based Detection**  
-  Designed a white-box attack methodology for evaluating model robustness using static control-flow analysis.
-
-- **KNN Enhancer (Innovative ML Method)**  
-  Proposed and implemented a novel variation of the K-Nearest Neighbors algorithm to enhance classification accuracy.
-
-- **GeoGebra Automation**  
-  Created a Python-based toolkit for automating the solution and visualization of complex algebraic and geometric problems.
+- **M.Sc. in Computer Science, Data Science & AI track (with thesis)**, Ariel University  
+  *Oct 2025 – Present* · Graduate research prize, 2026
+- **B.Sc. in Computer Science & Mathematics**, Ariel University  
+  *Oct 2020 – Jun 2024*
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Skills
 
-### Languages & Frameworks
-- Python (pandas, NumPy, scikit-learn, etc.)
-- SQL | Java | C/C++ | Node.js
-
-### Data & Analytics
-- DBT, Apache Airflow, Kafka, Trino, ClickHouse, CockroachDB
-- Tableau (Server & Desktop), Grafana, DBeaver
-- Docker, Git, GitHub
+| Area | Tools |
+|---|---|
+| **AI & ML** | Hugging Face, vLLM, MCP, agent frameworks, scikit-learn |
+| **Languages** | Python, SQL, Java, C/C++, Node.js |
+| **Data engineering** | Airflow, dbt, Kafka, Trino, ClickHouse, CockroachDB |
+| **BI & monitoring** | Tableau (Server & Desktop), Grafana |
+| **Tooling** | Docker, Git |
 
 ---
 
-## 📫 Let’s Connect
-- 📍 Jerusalem, Israel  
-- 📧 hilleloh@gmail.com  
-- 📧 hillel.ohayon@msmail.ariel.ac.il  
-- 🔗 **LinkedIn:** https://www.linkedin.com/in/hillel-ohayon-195797230/  
-- 🔗 **GitHub:** https://github.com/HILLELOH  
+## 📫 Contact
+
+- 📍 Jerusalem, Israel
+- 📧 hilleloh@gmail.com · hillel.ohayon@msmail.ariel.ac.il
+- 🔗 [LinkedIn](https://www.linkedin.com/in/hillel-ohayon-195797230/) · [GitHub](https://github.com/HILLELOH)
